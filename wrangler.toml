@@ -1,0 +1,24 @@
+name = "feedback-orchestrator"
+main = "src/index.ts"
+compatibility_date = "2024-12-01"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "feedback-db"
+database_id = "560d077d-5d0a-4ba7-896a-19dad1398987" 
+
+# Workers AI binding
+[ai]
+binding = "AI"
+
+# Vectorize index for semantic search
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "feedback-embeddings"
+
+# Workflows binding
+[[workflows]]
+name = "feedback-processor"
+binding = "FEEDBACK_WORKFLOW"
+class_name = "FeedbackWorkflow"
